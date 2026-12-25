@@ -32,5 +32,5 @@ person.cur
 HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\normal.cur,%10%\%CUR_DIR%\help.cur,%10%\%CUR_DIR%\working.ani,%10%\%CUR_DIR%\busy.ani,%10%\%CUR_DIR%\precision.cur,%10%\%CUR_DIR%\text.cur,%10%\%CUR_DIR%\handwriting.cur,%10%\%CUR_DIR%\unavailable.cur,%10%\%CUR_DIR%\vertical.cur,%10%\%CUR_DIR%\horizontal.cur,%10%\%CUR_DIR%\diagonal1.cur,%10%\%CUR_DIR%\diagonal2.cur,%10%\%CUR_DIR%\move.cur,%10%\%CUR_DIR%\alternate.cur,%10%\%CUR_DIR%\link.cur,%10%\%CUR_DIR%\location.cur,%10%\%CUR_DIR%\person.cur"
 
 [Strings]
-CUR_DIR="Cursors\CustomStickerCursors"
-SCHEME_NAME="Custom Sticker Cursors"
+CUR_DIR="Cursors\NeoDefaultWindowsCursors"
+SCHEME_NAME="NeoDefault Windows Cursors"
