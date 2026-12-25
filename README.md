@@ -38,17 +38,24 @@ neodefault-windows-cursors/
 
 ## 🚀 Installation Guide (Windows 10 / 11)
 
-1. **Download the repository:**
-   - Click the green **`<> Code`** button at the top of this page and select **Download ZIP**, then extract the folder.
-2. **Run the installer script:**
-   - Open the `cursor_files` folder.
-   - Right-click on **`install.inf`** and select **Install**. *(On Windows 11, click **Show more options** first if you don't see **Install**).*
-   - Approve the User Account Control (UAC) prompt if asked.
-3. **Apply the cursor scheme:**
-   - Open **Settings** > **Bluetooth & devices** > **Mouse** > **Additional mouse settings** (or press `Win + R`, type `main.cpl`, and press **Enter**).
-   - Switch to the **Pointers** tab.
-   - Under **Scheme**, select **`NeoDefault Windows Cursors`** from the dropdown menu.
-   - Click **Apply**, then **OK**.
+First, download the repository by clicking the green **`<> Code`** button at the top of this page, selecting **Download ZIP**, and extracting the folder. Then follow either method below:
+
+### Option 1: Automatic Install (Recommended)
+1. Open the extracted **`cursor_files`** folder.
+2. Right-click on **`install.inf`** and select **Install**.  
+   *(On Windows 11, click **Show more options** first if you don't see **Install**).*
+3. Approve the User Account Control (UAC) prompt if asked.
+4. Open **Mouse Properties**: press `Win + R`, type `main.cpl`, and press **Enter**.
+5. Go to the **Pointers** tab, select **`NeoDefault Windows Cursors`** from the **Scheme** dropdown menu, and click **Apply** > **OK**.
+
+### Option 2: Manual Install
+Use this method if `install.inf` is blocked by system permissions or if you prefer setting pointers individually:
+1. Copy the **`cursor_files`** folder (or rename it to `NeoDefaultWindowsCursors`) into `C:\Windows\Cursors\` *(Administrator permission required)*.
+2. Press `Win + R`, type `main.cpl`, and press **Enter** to open **Mouse Properties**.
+3. Switch to the **Pointers** tab.
+4. Under **Customize**, select each pointer role one by one, click **Browse...**, and pick the matching `.cur` or `.ani` file from `C:\Windows\Cursors\NeoDefaultWindowsCursors` (refer to the table below).
+5. Click **Save As...**, name your scheme **`NeoDefault Windows Cursors`**, and click **OK**.
+6. Click **Apply** > **OK**.
 
 ---
 
@@ -79,11 +86,11 @@ neodefault-windows-cursors/
 ## 🗑️ Uninstallation
 
 1. Open **Mouse Properties** (`main.cpl`) > **Pointers** tab.
-2. Switch the scheme back to **Windows Default (system scheme)** and click **Apply**.
-3. Delete the `CustomStickerCursors` folder located in `C:\Windows\Cursors\`.
+2. Switch the scheme back to **Windows Default (system scheme)** (or select your custom scheme and click **Delete**) and click **Apply**.
+3. Delete the `NeoDefaultWindowsCursors` folder from `C:\Windows\Cursors\`.
 
 ---
 
 ## 📄 License
 
-This project is open-source and available for personal and desktop customization use.
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
